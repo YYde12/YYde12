@@ -1,16 +1,157 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**YYde12/YYde12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Yu Yu 👋
 
-Here are some ideas to get you started:
+### Computational Engineering | Artificial Intelligence | Industrial IoT
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Darmstadt, Germany (🇩🇪)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YYde12)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+<img align="right" src="./profile.jpg" width="200" alt="Yu Yu">
+
+I am a Computational Engineering master's student at 
+**Technische Universität Darmstadt**, with a background 
+in Energy and Power Engineering from **Shandong University**.
+
+- 🎓 Computational Engineering @ TU Darmstadt
+- ⚡ Energy and Power Engineering @ Shandong University
+- 🤖 Artificial Intelligence & Reinforcement Learning
+- 🏭 Industrial IoT & Automation
+- 🖥️ IT Infrastructure & Data Center Operations
+- 🌱 Exploring Data Engineering & Cloud Technologies
+- 🏸 Badminton & Traveling
+
+<br clear="right"/>
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### Artificial Intelligence & Machine Learning
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![RL](https://img.shields.io/badge/Reinforcement_Learning-00897B?style=for-the-badge)
+![SB3](https://img.shields.io/badge/Stable_Baselines3-4051B5?style=for-the-badge)
+
+### Industrial IoT & Automation
+
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
+![OPCUA](https://img.shields.io/badge/OPC_UA-005A9C?style=for-the-badge)
+![IIoT](https://img.shields.io/badge/Industrial_IoT-0078D4?style=for-the-badge)
+
+### Development Tools & Platforms
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 Sequential Object Placement using Reinforcement Learning
+
+**Master's Thesis | TU Darmstadt**
+
+Developed reinforcement learning environments for sequential 
+2D and 3D object packing using MaskablePPO and 
+heuristic-guided action masking.
+
+- Designed custom reinforcement learning environments.
+- Developed heuristic-guided action masking strategies.
+- Evaluated packing efficiency and policy generalization.
+- Compared reinforcement learning agents against heuristic baselines.
+
+#### Experimental Results
+
+| Evaluation | Proposed Method | Best Heuristic |
+|:-----------|:---------------:|:--------------:|
+| 2D Polygon Packing | **94.12%** | 93.78% |
+| 3D Suitcase Packing | **86.97%** | 86.48% |
+| Generalization Experiment | **81.44%** | 71.79% |
+
+**Technologies:** Python, PyTorch, Stable-Baselines3, PPO, Action Masking
+
+---
+
+### 📦 Irregular 3D Bin Packing
+
+Explored reinforcement learning and geometric optimization 
+for irregular 3D object packing.
+
+- Candidate placement generation
+- Collision detection
+- 3D geometric optimization
+- Heightmap-based spatial representation
+
+**Technologies:** Python, Deep Reinforcement Learning, 
+3D Geometry, Numerical Optimization
+
+---
+
+### 🏭 Industrial IoT Data Acquisition
+
+Developed an industrial data acquisition solution using 
+OPC UA and MQTT to collect and publish real-time machine data.
+
+- Real-time industrial data acquisition
+- MQTT-based data transmission
+- Machine data simulation
+- JSON-based data processing
+
+**Technologies:** Python, OPC UA, MQTT, JSON
+
+---
+
+### 🖨️ OPC UA Integration for 3D Printing
+
+Developed an OPC UA server for an FFF 3D printer to enable 
+standardized industrial communication and machine data access.
+
+**Technologies:** OPC UA, Industrial Automation, 3D Printing
+
+---
+
+## 🔬 Research Interests
+
+- Deep Reinforcement Learning
+- Machine Learning
+- Natural Language Processing
+- Computer Vision
+- Robotics and Intelligent Systems
+- Combinatorial Optimization
+- Industrial Internet of Things
+- AI for Engineering Applications
+
+---
+
+## 📫 Connect with Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YYde12)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/yu-yude)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yuyu.de0210@gmail.com)
+
+---
+
+<div align="center">
+
+### Thanks for visiting my profile!
+
+</div>
