@@ -14,7 +14,7 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" src="./profile.jpg" width="200" alt="Yu Yu">
+<img align="right" src="https://github.com/user-attachments/assets/f6642bbb-c2a9-4a07-a37a-4bfea3ce051d" width="180" alt="Yu Yu">
 
 I am a Computational Engineering master's student at 
 **Technische Universität Darmstadt**, with a background 
