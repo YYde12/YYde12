@@ -123,12 +123,24 @@ OPC UA and MQTT for industrial machine monitoring and data acquisition.
 
 ---
 
-### 🖨️ OPC UA Integration for 3D Printing
+### 🖨️ [OPC UA Sensor Monitoring for 3D Printing](https://github.com/YYde12/OPCUA-3D-Printer)
 
-Developed an OPC UA server for an FFF 3D printer to enable 
-standardized industrial communication and machine data access.
+**Advanced Design Project | TU Darmstadt**
 
-**Technologies:** OPC UA, Industrial Automation, 3D Printing
+Developed a multi-sensor data acquisition system for monitoring
+the Fused Filament Fabrication (FFF) process as part of a
+university engineering team.
+
+- Integrated 15 Tinkerforge sensor modules using two Raspberry Pi hosts.
+- Developed a Python-based OPC UA server exposing 42 sensor variables.
+- Monitored mechanical, environmental, and electrical parameters.
+- Enabled real-time data visualization and logging through UaExpert.
+- Added simulation, CSV recording, and statistical analysis tools.
+
+**Technologies:** Python, OPC UA, Raspberry Pi, Tinkerforge,
+UaExpert, Industrial IoT, Data Analysis
+
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YYde12/OPCUA-3D-Printer)
 
 ---
 
