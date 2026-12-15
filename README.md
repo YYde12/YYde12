@@ -106,17 +106,20 @@ for irregular 3D object packing.
 
 ---
 
-### 🏭 Industrial IoT Data Acquisition
+### 🏭 [Industrial IoT – OPC UA & MQTT](https://github.com/YYde12/Industrial-IoT-MQTT-OPCUA)
 
-Developed an industrial data acquisition solution using 
-OPC UA and MQTT to collect and publish real-time machine data.
+Developed an Industrial IoT simulation platform integrating
+OPC UA and MQTT for industrial machine monitoring and data acquisition.
 
-- Real-time industrial data acquisition
-- MQTT-based data transmission
-- Machine data simulation
-- JSON-based data processing
+- CNC machine simulation with 9 object groups and 71 OPC UA variables.
+- Event-driven OPC UA-to-MQTT status gateway.
+- Configurable JSON-based industrial telemetry replay.
+- Multi-topic MQTT publishing and subscription testing.
+- OPC UA client development and communication verification.
 
-**Technologies:** Python, OPC UA, MQTT, JSON
+**Technologies:** Python, OPC UA, MQTT, JSON, Industrial IoT
+
+[View Repository →](https://github.com/YYde12/Industrial-IoT-MQTT-OPCUA)
 
 ---
 
