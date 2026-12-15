@@ -119,7 +119,7 @@ OPC UA and MQTT for industrial machine monitoring and data acquisition.
 
 **Technologies:** Python, OPC UA, MQTT, JSON, Industrial IoT
 
-[View Repository →](https://github.com/YYde12/Industrial-IoT-MQTT-OPCUA)
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YYde12/Industrial-IoT-MQTT-OPCUA)
 
 ---
 
