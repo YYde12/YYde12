@@ -66,28 +66,35 @@ in Energy and Power Engineering from **Shandong University**.
 
 ## 🚀 Featured Projects
 
-### 🤖 Sequential Object Placement using Reinforcement Learning
+### 🤖 [Sequential Object Placement using Reinforcement Learning](https://github.com/YYde12/RL-Sequential-Object-Placement)
 
-**Master's Thesis | TU Darmstadt**
+**Master's Thesis | Technische Universität Darmstadt | 2026**
 
-Developed reinforcement learning environments for sequential 
-2D and 3D object packing using MaskablePPO and 
-heuristic-guided action masking.
+Developed a deep reinforcement learning framework for sequential
+2D and 3D object packing using MaskablePPO and heuristic-guided
+action masking.
 
-- Designed custom reinforcement learning environments.
-- Developed heuristic-guided action masking strategies.
-- Evaluated packing efficiency and policy generalization.
-- Compared reinforcement learning agents against heuristic baselines.
+| 2D Tetris Packing | 3D Suitcase Packing |
+|:---:|:---:|
+| ![2D](https://raw.githubusercontent.com/YYde12/RL-Sequential-Object-Placement/main/media/packing-2d.gif) | ![3D](https://raw.githubusercontent.com/YYde12/RL-Sequential-Object-Placement/main/media/packing-3d.gif) |
 
-#### Experimental Results
+#### Key Results
 
-| Evaluation | Proposed Method | Best Heuristic |
-|:-----------|:---------------:|:--------------:|
-| 2D Polygon Packing | **94.12%** | 93.78% |
-| 3D Suitcase Packing | **86.97%** | 86.48% |
-| Generalization Experiment | **81.44%** | 71.79% |
+| Environment | Proposed Method | Best Heuristic |
+|:---|:---:|:---:|
+| 2D · 10×16 | **94.12%** | 93.78% |
+| 3D · 20×20×20 | **86.97%** | 86.48% |
+| 3D · 15×10×8 | **86.17%** | 74.88% |
+| 3D · 10×8×6 | **81.44%** | 71.79% |
 
-**Technologies:** Python, PyTorch, Stable-Baselines3, PPO, Action Masking
+Achieved an improvement of up to **11.29 percentage points**
+in average packing fill rate over the best heuristic baseline
+in the evaluated 3D environments.
+
+**Technologies:** Python, PyTorch, Gymnasium, Stable-Baselines3,
+MaskablePPO, Reinforcement Learning, Combinatorial Optimization
+
+[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YYde12/RL-Sequential-Object-Placement)
 
 ---
 
