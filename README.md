@@ -98,18 +98,25 @@ MaskablePPO, Reinforcement Learning, Combinatorial Optimization
 
 ---
 
-### 📦 Irregular 3D Bin Packing
+### 📦 [3D Bin Packing Simulation](https://github.com/YYde12/Packing-3D-Sim)
 
-Explored reinforcement learning and geometric optimization 
-for irregular 3D object packing.
+Developed a physics-based 3D packing simulator using NVIDIA Isaac Sim and Isaac Lab, integrating geometric optimization, ray-casting perception, and automated object placement.
 
-- Candidate placement generation
-- Collision detection
-- 3D geometric optimization
-- Heightmap-based spatial representation
+<p align="center">
+  <img src="https://raw.githubusercontent.com/YYde12/Packing-3D-Sim/main/media/suitcases.gif"
+       width="480"
+       alt="3D Bin Packing Simulation in NVIDIA Isaac Sim">
+</p>
 
-**Technologies:** Python, Deep Reinforcement Learning, 
-3D Geometry, Numerical Optimization
+- Ray-casting-based heightmap generation
+- Heuristic placement optimization
+- Static stability analysis using convex hulls
+- 3D object orientation and pose computation
+- Physics-based simulation and visualization
+
+**Technologies:** Python, NVIDIA Isaac Sim, Isaac Lab, NumPy, Shapely, Computational Geometry
+
+[![View Project](https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YYde12/Packing-3D-Sim)
 
 ---
 
